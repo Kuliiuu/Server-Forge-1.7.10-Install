@@ -20,5 +20,3 @@ Just 2 simple scripts to help installing a 1.7.10 Forge server.
 
 # How do I increase the server's ram?
 Change the 4 in -Xmx4G to your desired value. 4 stands for 4 GB of ram.
-
-This was made to make 1.7.10 Forge servers easier to start. Mainly made for my modpacks, works for every 1.7.10 modpack.
